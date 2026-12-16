@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_mixed_icc",
+  "source_file": "Code/finalSASCode3.sas",
+  "source_blob_sha": "95ff0b905bd95fda7f641371ef0e43f5de86f4f8",
+  "source_commit": "1f8352378cb431a6bcdc32cf97fa38af9757d8b2",
+  "notes": "Set3 school-level variance components in PROC MIXED and the ICC data step (first 1388 lines; later models not included); script.sas is a verbatim line range of the source file"
+}

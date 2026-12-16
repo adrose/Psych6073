@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_mi_fisher_corr",
+  "source_file": "Code/finalSASCode2.sas",
+  "source_blob_sha": "b8059796bc4cdb0d99aa5337065e0b3a4ebf1183",
+  "source_commit": "1f8352378cb431a6bcdc32cf97fa38af9757d8b2",
+  "notes": "Set2 multiple imputation (PROC MI, MCMC) then Fisher correlations per imputation; script.sas is a verbatim line range of the source file"
+}

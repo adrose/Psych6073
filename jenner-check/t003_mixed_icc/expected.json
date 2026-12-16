@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-16T11:35:55.245458Z",
+  "_captured_run_id": "r_755f784fcb15423494f2a0a3bba44037",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.SET3 has 100 observations and 11 variables.",
+    "NOTE: PROCEDURE MIXED used (Total process time):",
+    "NOTE: The data set WORK.ICC has 2 observations and 5 variables.",
+    "NOTE: PROCEDURE PRINT used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

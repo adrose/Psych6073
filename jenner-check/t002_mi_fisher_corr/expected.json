@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-16T11:35:55.244545Z",
+  "_captured_run_id": "r_9eaa66df459c467ab54952bcccaf261b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.SET2 has 75 observations and 4 variables.",
+    "NOTE: PROCEDURE PRINT used (Total process time):",
+    "NOTE: The data set WORK.OUTM1 has 750 observations and 5 variables.",
+    "NOTE: PROCEDURE MI used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

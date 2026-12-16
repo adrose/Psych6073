@@ -1,0 +1,82 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data Set2;
+5          input sub z x y; cards;
+81         							  ;
+
+NOTE: The data set WORK.SET2 has 75 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+82         proc print; run;
+
+NOTE: There were 75 observations read from the data set WORK.SET2.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+83
+84         proc mi data = Set2 nimpute = 10 out=outm1;
+85         mcmc initial=em;
+86         var z x y;
+87         run;
+NOTE: The data set WORK.OUTM1 has 750 observations and 5 variables.
+NOTE: PROCEDURE MI used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+88
+89         proc corr data=outm1 fisher(biasadj=no);
+90         var z x y;
+91         by _Imputation_;
+92         ods output FisherPearsonCorr=outz;
+93         run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+94
+95         data outz;
+96         set outz;
+97         StdZ= 1/sqrt(NObs-3);
+98         Pair=catx(' ',var,withvar);
+99         run;
+
+NOTE: There were 6 observations read from the data set WORK.OUTZ.
+NOTE: The data set WORK.OUTZ has 6 observations and 13 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+100
+101        proc sort data=outz;
+102                by Pair _Imputation_;
+103                run;
+NOTE: There were 6 observations read from the data set WORK.OUTZ.
+NOTE: The data set WORK.OUTZ has 6 observations and 13 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+104
+105        proc print data=outz noobs;
+106                title 'Fisher''s Correlation Statistics';
+107                by Pair;
+108                var _Imputation_ Corr ZVal;
+109                run;
+
+NOTE: There were 6 observations read from the data set WORK.OUTZ.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
