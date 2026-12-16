@@ -1,0 +1,67 @@
+                                                   The Jenner System            11:35 Wednesday, December 16, 2026     1
+
+                                                  The Mixed Procedure
+                                                   Model Information               
+
+                                     Data Set                             WORK.SET3
+                                     Dependent Variable                        lang
+                                     Covariance Structure       Variance Components
+                                     Subject Effect                        schoolnr
+                                     Estimation Method                         REML
+                                     Residual Variance Method               Profile
+                                     Fixed Effects SE Method            Model-Based
+                                     Degrees of Freedom Method          Containment
+
+                                                Class Level Information        
+
+                                        Class       Levels  Values             
+                                        --------  --------  -------------------
+                                        schoolnr         8  1 2 3 9 10 12 13 14
+
+                                                       Dimensions            
+
+                                           Covariance Parameters            2
+                                           Columns in X                     1
+                                           Columns in Z per Subject         1
+                                           Subjects                         8
+                                           Max Obs per Subject             25
+
+                                                Number of Observations          
+
+                                       Number of Observations Read           100
+                                       Number of Observations Used           100
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                 
+
+                                  Iteration  Evaluations  -2 Res Log Like   Criterion
+                                  ---------  -----------  ---------------  ----------
+                                          0            1     736.94629209            
+                                          1            2     704.89215391  0.00071654
+                                          2            1     704.66996804  0.00009335
+                                          3            1     704.64335137  0.00000220
+                                          4            1     704.64276681  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates
+
+                                             Cov Parm   Subject   Estimate
+                                             ---------  --------  --------
+                                             Intercept  schoolnr   52.0782
+                                             Residual              58.2166
+
+                                                     Fit Statistics          
+
+                                           -2 Res Log Likelihood        704.6
+                                           AIC (Smaller is Better)      708.6
+                                           AICC (Smaller is Better)     708.8
+                                           BIC (Smaller is Better)      708.8
+                                                   The Jenner System            11:35 Wednesday, December 16, 2026     2
+
+                             Obs    CovParm      Subject     Estimate       bvar        icc
+
+                              1     Intercept    schoolnr     52.0782    52.0782     .
+                              2     Residual                  58.2166    52.0782    0.47217
+

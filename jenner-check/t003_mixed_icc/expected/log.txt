@@ -1,0 +1,51 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data Set3; input schoolnr pupilNR lang ses IQverb sex Minority denomina schses schiqv schmin;cards;
+1374       ;
+1375
+
+NOTE: The data set WORK.SET3 has 100 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+1376       ods output CovParms = covp;
+1377       proc mixed data=Set3;
+1378       class schoolnr ;
+1379       model lang =  ;
+1380       random intercept / sub=schoolnr type = vc ;
+1381       run;
+NOTE: Convergence criteria met.
+NOTE: PROCEDURE MIXED used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+      
+
+1382
+1383       data icc;
+1384       	set covp end=last;
+1385       	retain bvar;
+1386       	if subject ~="" then bvar=estimate;
+1387       	if last then icc = bvar/(bvar+estimate);
+1388       run;
+
+NOTE: There were 2 observations read from the data set WORK.COVP.
+NOTE: The data set WORK.ICC has 2 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+1389       proc print data = icc;
+1390       run;
+
+NOTE: There were 2 observations read from the data set WORK.ICC.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+1391

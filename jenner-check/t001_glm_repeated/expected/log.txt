@@ -1,0 +1,30 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Repeated measures problem, Dataset 1 */
+5          /* You have four therapies and four time measures, pre and three post measures.
+6          Assume that the measures are comparable.
+7          Run the analyses using proc glm and proc mixed*/
+8          data Set1;
+9          input subj group therapy $ pre post1-post3; cards;
+50         ;
+51
+
+NOTE: The data set WORK.SET1 has 40 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+52         PROC GLM DATA=Set1;
+53         CLASS subj group;
+54         MODEL pre post1-post3 = group ;
+55         repeated  time 4 / printe;
+56         run;
+57
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+

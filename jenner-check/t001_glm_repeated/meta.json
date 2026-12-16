@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_glm_repeated",
+  "source_file": "Code/finalSASCode.sas",
+  "source_blob_sha": "e7be3838f3a39cc9be041d4920da953749ca9902",
+  "source_commit": "1f8352378cb431a6bcdc32cf97fa38af9757d8b2",
+  "notes": "PROC GLM repeated-measures analysis of the four-therapy Set1 data (the first step of the file; the later PROC IMPORT/MIXED step reads a CSV not in the repo and is not included); script.sas is a verbatim line range of the source file"
+}
